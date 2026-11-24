@@ -4,13 +4,17 @@ An offline photo editor and RAW developer for Android, inspired by the colors of
 
 [English](#english) · [繁體中文](#繁體中文) · [日本語](#日本語)
 
-**[Download v1.3.4 APK (ARM64)](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.3.4/Leica-M-Darkroom-1.3.4-arm64.apk)**  
-[Release notes](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.3.4) · [Source ZIP](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.3.4/Leica-M-Darkroom-1.3.4-source.zip) · [All releases](https://github.com/marvinsir/leica-m-darkroom/releases)
+**[Download v1.4.1 APK (ARM64)](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.1/Leica-M-Darkroom-1.4.1-arm64.apk)**
+
+[Release notes](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.4.1) · [Buildable source ZIP](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.1/Leica-M-Darkroom-1.4.1-source.zip) · [All releases](https://github.com/marvinsir/leica-m-darkroom/releases)
+
+Posters / 宣傳圖 / 紹介画像 — [English](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.1/Leica-M-Darkroom-1.4.1-Poster-en.png) · [繁體中文](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.1/Leica-M-Darkroom-1.4.1-Poster-zh-TW.png) · [日本語](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.1/Leica-M-Darkroom-1.4.1-Poster-ja.png) · [ZIP](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.1/Leica-M-Darkroom-1.4.1-Campaign.zip)
 
 ## English
 
 ### Install or update
 
+- **Updating to v1.4.1.** The APK uses the same signing certificate as the published v1.3.4 APK and the v1.4.0 build. Install over either version to keep your local projects and settings.
 - Requires **Android 10 or later on ARM64**. Download the APK from GitHub and open it with your phone’s file manager.
 - **Updating from v1.3.3.** The published v1.3.4 APK uses a different signing certificate. If you want to keep working on existing projects, keep the old installation until you have an APK signed with the original key. If you choose a fresh install, first export the finished photos you want to keep and save copies of your custom LUT files. Uninstalling erases the app’s edit history, settings, and locally imported LUTs.
 
@@ -20,6 +24,13 @@ An offline photo editor and RAW developer for Android, inspired by the colors of
 2. Try **M9 Fast, High, or Full** for M9-inspired color, **MONOPAN** for black and white, or **LUT** for a color preset. The app processes photos on your phone, offline.
 3. Open **Advanced** for free, 1:1, 4:5, or 16:9 cropping, exposure, contrast, shadows, highlights, color, and detail adjustments. Tap **Original** to compare, or reopen a project later from **History** while its original file is still accessible.
 4. Tap **Save copy** to export to `Pictures/Leica M Darkroom`. Standard exports are capped at 16 MP with a maximum long edge of 8192 px. Film & Mono supports export at source resolution, subject to cropping and device memory.
+
+### Develop photographed negatives
+
+1. Open **Advanced → Film Scan** and import a photographed negative, or use the photo already open. Pick **Color Negative** or **B&W Negative**. For a photographed slide, use **Original tones**.
+2. For color film, choose **Film Stock**, then **Sample Film Base** and tap a clear, unexposed edge away from the sprocket holes. You can import a base reference photo or reuse the saved base across a roll shot with the same setup. With enough reliable scan data, measured RGB balance takes priority over the stock coefficients. **Standard Development** uses the original conversion.
+3. Use **Development** to set black and white points, temperature and tint. Export a development preset to reuse these settings and the stock choice, or import one to batch-apply it to several negatives. History retains each editable project.
+4. Use **Crop** to frame, rotate or draw along a film edge to straighten. Compare with **Original** and choose **Save copy**.
 
 ### Work with LUTs
 
@@ -36,6 +47,7 @@ An offline photo editor and RAW developer for Android, inspired by the colors of
 
 ### 安裝與升級
 
+- **升級到 v1.4.1。** 新 APK 與公開版 v1.3.4 和 v1.4.0 使用相同簽章，可直接覆蓋安裝並保留本機專案與設定。
 - 支援 **Android 10 以上的 ARM64 手機**。從 GitHub 下載 APK，再用手機的檔案管理員開啟。
 - **從 v1.3.3 升級。** 公開版 v1.3.4 APK 使用不同的簽署憑證。仍需編輯舊專案時，請保留原本的安裝，等你取得以原金鑰簽署的 APK。若選擇重新安裝，請先匯出要保留的成品，並另存自訂 LUT 原檔。卸載會清除 App 內的歷史圖庫、設定與已匯入的 LUT。
 
@@ -45,6 +57,13 @@ An offline photo editor and RAW developer for Android, inspired by the colors of
 2. 用 **M9 快速、高畫質或完整** 試日常光線下的色彩，以 **MONOPAN** 處理黑白，或在 **LUT** 選用色表。影像處理可在手機上離線完成。
 3. 從 **進階** 裁切照片並微調曝光、對比、亮部、陰影、色彩或細節。裁切支援自由比例、1:1、4:5 和 16:9。點 **原圖** 比對效果。原始照片仍可存取時，可從 **歷史圖庫** 開啟專案繼續修圖。
 4. 點 **儲存副本**，成品會寫入 `Pictures/Leica M Darkroom`。一般匯出上限為 1,600 萬像素、長邊 8192 像素。Film & Mono 支援依來源解析度匯出，實際尺寸取決於裁切與手機記憶體。
+
+### 顯影翻拍底片
+
+1. 開啟 **進階 → 底片掃描**，匯入翻拍的底片或使用已開啟的照片，選擇 **彩色負片** 或 **黑白負片**。翻拍正片可用 **原始色調** 編修。
+2. 彩色負片可指定 **片種**。點 **取樣片基**，選擇未曝光的透明片邊並避開齒孔。也能匯入片基參考照，或將已存片基用於同一翻拍條件下的同卷底片。掃描資料足夠時，RGB 平衡優先採用實測值。選 **標準顯影** 可使用原有的顯影方式。
+3. 在 **顯影調整** 修改黑點、白點、色溫與色偏。匯出顯影預設可帶走這些設定和片種，匯入後也能批次套用到多張底片。歷史圖庫會保留每張可繼續編修的專案。
+4. 用 **裁切** 調整取景、旋轉或沿著片邊畫線拉正。可切換 **原圖** 比對，完成後選 **儲存副本**。
 
 ### 使用 LUT
 
@@ -61,6 +80,7 @@ An offline photo editor and RAW developer for Android, inspired by the colors of
 
 ### インストールと更新
 
+- **v1.4.1への更新。** 公開版v1.3.4およびv1.4.0と署名が同じため、上書き更新で端末内のプロジェクトや設定を引き継げます。
 - **Android 10以降のARM64端末**に対応。GitHubからAPKをダウンロードし、端末のファイル管理アプリで開きます。
 - **v1.3.3からの移行。** 公開版v1.3.4のAPKは署名証明書が異なります。既存のプロジェクトを残したい場合は、以前の鍵で署名したAPKが用意できるまで旧版を残してください。入れ直す場合は、残したい写真を書き出し、自分で読み込んだLUTの元ファイルも別途保存してください。アンインストールすると、アプリ内の編集履歴・設定・読み込んだLUTが消去されます。
 
@@ -70,6 +90,13 @@ An offline photo editor and RAW developer for Android, inspired by the colors of
 2. M9の色合いは**高速・高画質・フル**、モノクロは**MONOPAN**、色調を変えるなら**LUT**を選びます。処理は端末内で行うため、オフラインでも使えます。
 3. **詳細設定**で切り抜き、露出、コントラスト、ハイライト、シャドウ、色や質感を調整します。切り抜きは自由比率、1:1、4:5、16:9に対応。**元画像**で仕上がりを見比べられます。元画像にアクセスできる間は、**編集履歴**から作業を再開できます。
 4. **コピーを保存**で `Pictures/Leica M Darkroom` に書き出します。通常は最大1,600万画素かつ長辺8192ピクセル。Film & Monoでは元の解像度での書き出しに対応し、実際のサイズは切り抜きと端末メモリに左右されます。
+
+### 複写したネガを現像する
+
+1. **詳細設定 → フィルムスキャン** で複写したネガを読み込むか、開いている写真を使い、**カラーネガ** または **白黒ネガ** を選びます。複写したポジフィルムは **元の色調** で編集できます。
+2. カラーネガでは **フィルム銘柄** を選び、**フィルムベースを測定** で送り穴を避けて未露光の透明な縁をタップします。ベース参照写真を読み込んだり、同じ条件で複写した同じロールに測定値を使ったりできます。十分なデータがあれば、RGBバランスにスキャンの実測値を優先します。従来の変換は **標準現像** で選べます。
+3. **現像調整** で黒点、白点、色温度、色かぶりを調整します。設定と銘柄を現像プリセットとして書き出し、複数コマに一括適用できます。編集履歴から各コマの作業を再開できます。
+4. **切り抜き** で構図や角度を調整し、フィルムの縁に沿って線を引くと傾きを補正できます。**元画像** と見比べて **コピーを保存** します。
 
 ### LUTを使う
 
@@ -81,6 +108,14 @@ An offline photo editor and RAW developer for Android, inspired by the colors of
 - **`INSTALL_FAILED_UPDATE_INCOMPATIBLE`** が出たら、旧版を削除する前に上の移行手順を確認してください。
 - 端末のシェルで **`Unable to open file`** と表示された場合は、ファイル管理アプリからインストールするか、APKを `/data/local/tmp/` にコピーしてから `pm install` を実行します。
 - RAWが開けない場合はJPEGで読み込みを試し、書き出しでメモリが不足する場合は小さめの画像でお試しください。不具合報告には端末、Androidのバージョン、カメラまたはファイル形式、エラー全文を添えてください。
+
+## v1.4.1 film stocks / 片種 / フィルム銘柄
+
+- Generic Color Negative / 通用彩色負片 / 汎用カラーネガ
+- Kodak Gold 200, Kodak ColorPlus 200, Kodak UltraMax 400, Kodak Portra 400, Kodak Ektar 100
+- Fujifilm 200, CineStill 800T
+
+The film-stock density coefficients and RGB matrices are adapted from [DarkSlide](https://github.com/kilianvivien/DarkSlide) (MIT). The app includes the original license notice in About.
 
 ## Film & Mono presets · 內建色表 · 内蔵LUT
 
