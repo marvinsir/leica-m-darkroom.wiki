@@ -4,17 +4,17 @@ An offline photo editor and RAW developer for Android, inspired by the colors of
 
 [English](#english) · [繁體中文](#繁體中文) · [日本語](#日本語)
 
-**[Download v1.4.1 APK (ARM64)](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.1/Leica-M-Darkroom-1.4.1-arm64.apk)**
+**[Download v1.4.9 APK (ARM64)](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.9/Leica-M-Darkroom-1.4.9-arm64.apk)**
 
-[Release notes](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.4.1) · [Buildable source ZIP](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.1/Leica-M-Darkroom-1.4.1-source.zip) · [All releases](https://github.com/marvinsir/leica-m-darkroom/releases)
+[Release notes](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.4.9) · [Buildable source ZIP](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.9/Leica-M-Darkroom-1.4.9-source.zip) · [All releases](https://github.com/marvinsir/leica-m-darkroom/releases)
 
-Posters / 宣傳圖 / 紹介画像 — [English](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.1/Leica-M-Darkroom-1.4.1-Poster-en.png) · [繁體中文](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.1/Leica-M-Darkroom-1.4.1-Poster-zh-TW.png) · [日本語](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.1/Leica-M-Darkroom-1.4.1-Poster-ja.png) · [ZIP](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.1/Leica-M-Darkroom-1.4.1-Campaign.zip)
+Posters / 宣傳圖 / 紹介画像 — [English](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.9/Leica-M-Darkroom-1.4.9-Poster-en.png) · [繁體中文](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.9/Leica-M-Darkroom-1.4.9-Poster-zh-TW.png) · [日本語](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.9/Leica-M-Darkroom-1.4.9-Poster-ja.png) · [ZIP](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.9/Leica-M-Darkroom-1.4.9-Campaign.zip)
 
 ## English
 
 ### Install or update
 
-- **Updating to v1.4.1.** The APK uses the same signing certificate as the published v1.3.4 APK and the v1.4.0 build. Install over either version to keep your local projects and settings.
+- **Updating to v1.4.9.** The signing certificate matches v1.4.1. An in-place update from a build with the same signing certificate keeps local projects and settings.
 - Requires **Android 10 or later on ARM64**. Download the APK from GitHub and open it with your phone’s file manager.
 - **Updating from v1.3.3.** The published v1.3.4 APK uses a different signing certificate. If you want to keep working on existing projects, keep the old installation until you have an APK signed with the original key. If you choose a fresh install, first export the finished photos you want to keep and save copies of your custom LUT files. Uninstalling erases the app’s edit history, settings, and locally imported LUTs.
 
@@ -22,14 +22,20 @@ Posters / 宣傳圖 / 紹介画像 — [English](https://github.com/marvinsir/le
 
 1. Tap **Import** and select a RAW, JPEG, or PNG file. RAW decoding was checked with DNG, ARW, NEF, CR2, CR3, RAF, RW2, and ORF samples. Compatibility varies by camera model and compression.
 2. Try **M9 Fast, High, or Full** for M9-inspired color, **MONOPAN** for black and white, or **LUT** for a color preset. The app processes photos on your phone, offline.
-3. Open **Advanced** for free, 1:1, 4:5, or 16:9 cropping, exposure, contrast, shadows, highlights, color, and detail adjustments. Tap **Original** to compare, or reopen a project later from **History** while its original file is still accessible.
-4. Tap **Save copy** to export to `Pictures/Leica M Darkroom`. Standard exports are capped at 16 MP with a maximum long edge of 8192 px. Film & Mono supports export at source resolution, subject to cropping and device memory.
+3. Open **Advanced** for free, 1:1, 4:5, or 16:9 cropping, exposure, contrast, shadows, highlights, color, and detail adjustments. Tap **Original** to compare, or reopen a project later from **History** while its original file is still accessible. Pinch to zoom and use Undo to step backward through edits.
+4. Tap **Save copy** to set the output size. The finished JPEG or PNG is saved to `Pictures/Leica M Darkroom`.
+
+### Export at original resolution or a custom size
+
+- Choose **Original Resolution** to reopen the source and apply the existing crop, rotation and edits at its decoded resolution. This works in every development mode.
+- Set a long edge or exact width and height. **Keep Aspect Ratio** preserves framing and offers optional interpolation. **Crop to Fill**, **Fit with Black Borders** and **Stretch to Fill** use the specified dimensions. Drag the single-photo preview to position the export crop.
+- Check the displayed final dimensions before saving. Custom size allows up to **64 MP and 16,384 px per side**, subject to device memory and decoding. **Standard Size** uses up to 16 MP and 8192 px. If the requested render fails, confirm the displayed standard dimensions to retry.
 
 ### Develop photographed negatives
 
-1. Open **Advanced → Film Scan** and import a photographed negative, or use the photo already open. Pick **Color Negative** or **B&W Negative**. For a photographed slide, use **Original tones**.
+1. Open **Advanced → Film Scan** and import a photographed negative, or use the photo already open. Pick **Color Negative** or **B&W Negative**. For a photographed slide, use **Advanced → Disable Development**.
 2. For color film, choose **Film Stock**, then **Sample Film Base** and tap a clear, unexposed edge away from the sprocket holes. You can import a base reference photo or reuse the saved base across a roll shot with the same setup. With enough reliable scan data, measured RGB balance takes priority over the stock coefficients. **Standard Development** uses the original conversion.
-3. Use **Development** to set black and white points, temperature and tint. Export a development preset to reuse these settings and the stock choice, or import one to batch-apply it to several negatives. History retains each editable project.
+3. Use **Development** to set black and white points, temperature and tint. Export a development preset to reuse these settings and the stock choice, or import one to batch-apply it to several negatives. History retains each editable project. A magnifier helps check the film-base sample, and **Lock Roll Color** reuses the roll calibration. In **Export Batch**, choose the output size and retry failed frames only if needed.
 4. Use **Crop** to frame, rotate or draw along a film edge to straighten. Compare with **Original** and choose **Save copy**.
 
 ### Work with LUTs
@@ -47,7 +53,7 @@ Posters / 宣傳圖 / 紹介画像 — [English](https://github.com/marvinsir/le
 
 ### 安裝與升級
 
-- **升級到 v1.4.1。** 新 APK 與公開版 v1.3.4 和 v1.4.0 使用相同簽章，可直接覆蓋安裝並保留本機專案與設定。
+- **升級到 v1.4.9。** APK 與 v1.4.1 簽章相同。同簽章版本可覆蓋安裝，並保留本機專案與設定。
 - 支援 **Android 10 以上的 ARM64 手機**。從 GitHub 下載 APK，再用手機的檔案管理員開啟。
 - **從 v1.3.3 升級。** 公開版 v1.3.4 APK 使用不同的簽署憑證。仍需編輯舊專案時，請保留原本的安裝，等你取得以原金鑰簽署的 APK。若選擇重新安裝，請先匯出要保留的成品，並另存自訂 LUT 原檔。卸載會清除 App 內的歷史圖庫、設定與已匯入的 LUT。
 
@@ -55,14 +61,20 @@ Posters / 宣傳圖 / 紹介画像 — [English](https://github.com/marvinsir/le
 
 1. 點 **匯入**，開啟 RAW、JPEG 或 PNG。RAW 解碼已用 DNG、ARW、NEF、CR2、CR3、RAF、RW2 和 ORF 樣本驗證，實際相容性依相機機型與壓縮方式而異。
 2. 用 **M9 快速、高畫質或完整** 試日常光線下的色彩，以 **MONOPAN** 處理黑白，或在 **LUT** 選用色表。影像處理可在手機上離線完成。
-3. 從 **進階** 裁切照片並微調曝光、對比、亮部、陰影、色彩或細節。裁切支援自由比例、1:1、4:5 和 16:9。點 **原圖** 比對效果。原始照片仍可存取時，可從 **歷史圖庫** 開啟專案繼續修圖。
-4. 點 **儲存副本**，成品會寫入 `Pictures/Leica M Darkroom`。一般匯出上限為 1,600 萬像素、長邊 8192 像素。Film & Mono 支援依來源解析度匯出，實際尺寸取決於裁切與手機記憶體。
+3. 從 **進階** 裁切照片並微調曝光、對比、亮部、陰影、色彩或細節。裁切支援自由比例、1:1、4:5 和 16:9。點 **原圖** 比對效果。原始照片仍可存取時，可從 **歷史圖庫** 開啟專案繼續修圖。可雙指縮放檢查細節，也能逐步回退。
+4. 點 **儲存副本**設定輸出尺寸，成品會以 JPEG 或 PNG 寫入 `Pictures/Leica M Darkroom`。
+
+### 原片解析度與自訂輸出尺寸
+
+- 選 **原片解析度**，以原檔解碼尺寸重新套用裁切、旋轉和編輯。所有顯影模式皆可使用。
+- 可指定長邊或寬高。**保持比例**會保留構圖，可手動開啟插值放大；**裁切填滿**、**補黑邊**和**拉伸填滿**則用指定寬高輸出。單張裁切可拖動預覽調整位置。
+- 儲存前確認最終像素尺寸。自訂上限為 **6400 萬像素、單邊 16,384 px**，實際依手機記憶體與解碼而定。**標準尺寸**上限為 1600 萬像素、長邊 8192 px。指定尺寸處理失敗時，可確認標準輸出尺寸後重試。
 
 ### 顯影翻拍底片
 
-1. 開啟 **進階 → 底片掃描**，匯入翻拍的底片或使用已開啟的照片，選擇 **彩色負片** 或 **黑白負片**。翻拍正片可用 **原始色調** 編修。
+1. 開啟 **進階 → 底片掃描**，匯入翻拍的底片或使用已開啟的照片，選擇 **彩色負片** 或 **黑白負片**。翻拍正片可選 **進階 → 關閉顯影** 後編修。
 2. 彩色負片可指定 **片種**。點 **取樣片基**，選擇未曝光的透明片邊並避開齒孔。也能匯入片基參考照，或將已存片基用於同一翻拍條件下的同卷底片。掃描資料足夠時，RGB 平衡優先採用實測值。選 **標準顯影** 可使用原有的顯影方式。
-3. 在 **顯影調整** 修改黑點、白點、色溫與色偏。匯出顯影預設可帶走這些設定和片種，匯入後也能批次套用到多張底片。歷史圖庫會保留每張可繼續編修的專案。
+3. 在 **顯影調整** 修改黑點、白點、色溫與色偏。匯出顯影預設可帶走這些設定和片種，匯入後也能批次套用到多張底片。歷史圖庫會保留每張可繼續編修的專案。用放大鏡確認片基取樣，可鎖定同卷色彩；在批次輸出可選尺寸，並只重試失敗的照片。
 4. 用 **裁切** 調整取景、旋轉或沿著片邊畫線拉正。可切換 **原圖** 比對，完成後選 **儲存副本**。
 
 ### 使用 LUT
@@ -80,7 +92,7 @@ Posters / 宣傳圖 / 紹介画像 — [English](https://github.com/marvinsir/le
 
 ### インストールと更新
 
-- **v1.4.1への更新。** 公開版v1.3.4およびv1.4.0と署名が同じため、上書き更新で端末内のプロジェクトや設定を引き継げます。
+- **v1.4.9への更新。** v1.4.1と同じ署名です。同じ署名のビルドから上書きして、プロジェクトや設定を引き継げます。
 - **Android 10以降のARM64端末**に対応。GitHubからAPKをダウンロードし、端末のファイル管理アプリで開きます。
 - **v1.3.3からの移行。** 公開版v1.3.4のAPKは署名証明書が異なります。既存のプロジェクトを残したい場合は、以前の鍵で署名したAPKが用意できるまで旧版を残してください。入れ直す場合は、残したい写真を書き出し、自分で読み込んだLUTの元ファイルも別途保存してください。アンインストールすると、アプリ内の編集履歴・設定・読み込んだLUTが消去されます。
 
@@ -88,14 +100,20 @@ Posters / 宣傳圖 / 紹介画像 — [English](https://github.com/marvinsir/le
 
 1. **読み込む**からRAW、JPEG、PNGを開きます。RAWはDNG、ARW、NEF、CR2、CR3、RAF、RW2、ORFのサンプルでデコードを確認しています。対応状況は機種や圧縮方式によって異なります。
 2. M9の色合いは**高速・高画質・フル**、モノクロは**MONOPAN**、色調を変えるなら**LUT**を選びます。処理は端末内で行うため、オフラインでも使えます。
-3. **詳細設定**で切り抜き、露出、コントラスト、ハイライト、シャドウ、色や質感を調整します。切り抜きは自由比率、1:1、4:5、16:9に対応。**元画像**で仕上がりを見比べられます。元画像にアクセスできる間は、**編集履歴**から作業を再開できます。
-4. **コピーを保存**で `Pictures/Leica M Darkroom` に書き出します。通常は最大1,600万画素かつ長辺8192ピクセル。Film & Monoでは元の解像度での書き出しに対応し、実際のサイズは切り抜きと端末メモリに左右されます。
+3. **詳細設定**で切り抜き、露出、コントラスト、ハイライト、シャドウ、色や質感を調整します。切り抜きは自由比率、1:1、4:5、16:9に対応。**元画像**で仕上がりを見比べられます。元画像にアクセスできる間は、**編集履歴**から作業を再開できます。ピンチで拡大し、操作を一段ずつ取り消せます。
+4. **コピーを保存**でサイズを選び、JPEGまたはPNGを `Pictures/Leica M Darkroom` に書き出します。
+
+### 原寸とサイズを指定した書き出し
+
+- **元画像の解像度**を選ぶと元ファイルを読み直し、切り抜き、回転、編集を反映します。すべての現像モードで使えます。
+- 長辺または幅・高さを指定。**縦横比を維持**では必要に応じて補間拡大を選べます。指定の幅・高さに仕上げる場合は、切り抜き、黒い余白、引き伸ばしを選べます。単枚の切り抜き位置はプレビューをドラッグして調整できます。
+- 書き出し前に最終サイズを確認できます。サイズ指定時は **最大6400万画素、各辺16,384 px** まで。端末のメモリやデコード状況に左右されます。**標準サイズ**は最大1600万画素、長辺8192 pxです。処理に失敗した場合は、表示された標準サイズで再試行できます。
 
 ### 複写したネガを現像する
 
-1. **詳細設定 → フィルムスキャン** で複写したネガを読み込むか、開いている写真を使い、**カラーネガ** または **白黒ネガ** を選びます。複写したポジフィルムは **元の色調** で編集できます。
+1. **詳細設定 → フィルムスキャン** で複写したネガを読み込むか、開いている写真を使い、**カラーネガ** または **白黒ネガ** を選びます。複写したポジフィルムは **詳細設定 → 現像をオフ** で元の色を活かして編集できます。
 2. カラーネガでは **フィルム銘柄** を選び、**フィルムベースを測定** で送り穴を避けて未露光の透明な縁をタップします。ベース参照写真を読み込んだり、同じ条件で複写した同じロールに測定値を使ったりできます。十分なデータがあれば、RGBバランスにスキャンの実測値を優先します。従来の変換は **標準現像** で選べます。
-3. **現像調整** で黒点、白点、色温度、色かぶりを調整します。設定と銘柄を現像プリセットとして書き出し、複数コマに一括適用できます。編集履歴から各コマの作業を再開できます。
+3. **現像調整** で黒点、白点、色温度、色かぶりを調整します。設定と銘柄を現像プリセットとして書き出し、複数コマに一括適用できます。編集履歴から各コマの作業を再開できます。ベース測定時は拡大表示を使え、同じロールの色を固定できます。一括書き出しではサイズ指定と失敗分のみの再試行が可能です。
 4. **切り抜き** で構図や角度を調整し、フィルムの縁に沿って線を引くと傾きを補正できます。**元画像** と見比べて **コピーを保存** します。
 
 ### LUTを使う
