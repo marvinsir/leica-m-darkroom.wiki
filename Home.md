@@ -8,7 +8,7 @@ An offline photo editor and RAW developer for Android, inspired by the colors of
 
 [Release notes](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.4.9) · [Buildable source ZIP](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.9/Leica-M-Darkroom-1.4.9-source.zip) · [All releases](https://github.com/marvinsir/leica-m-darkroom/releases)
 
-Posters / 宣傳圖 / 紹介画像 — [English](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.9/Leica-M-Darkroom-1.4.9-Poster-en.png) · [繁體中文](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.9/Leica-M-Darkroom-1.4.9-Poster-zh-TW.png) · [日本語](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.9/Leica-M-Darkroom-1.4.9-Poster-ja.png) · [ZIP](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.9/Leica-M-Darkroom-1.4.9-Campaign.zip)
+Posters / 宣傳圖 / 紹介画像 — [English](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.9/Leica-M-Darkroom-1.4.9-Poster-en-VI.png) · [繁體中文](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.9/Leica-M-Darkroom-1.4.9-Poster-zh-TW-VI.png) · [日本語](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.9/Leica-M-Darkroom-1.4.9-Poster-ja-VI.png) · [ZIP](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.9/Leica-M-Darkroom-1.4.9-Campaign-VI.zip)
 
 ## English
 
