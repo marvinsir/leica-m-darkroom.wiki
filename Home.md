@@ -4,11 +4,17 @@ An offline photo editor and RAW developer for Android, inspired by the colors of
 
 [English](#english) · [繁體中文](#繁體中文) · [日本語](#日本語)
 
-**[Download v1.4.12 APK (ARM64)](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.12/Leica-M-Darkroom-1.4.12-arm64.apk)**
+## Latest release / 最新版本 / 最新版 · v1.4.16
 
-[Release notes](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.4.12) · [Buildable source ZIP](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.12/Leica-M-Darkroom-1.4.12-source.zip) · [All releases](https://github.com/marvinsir/leica-m-darkroom/releases)
+[Android APK](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.16/Leica-M-Darkroom-1.4.16-arm64.apk) · [Source ZIP](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.16/Leica-M-Darkroom-1.4.16-source.zip) · [三語海報 / Posters ZIP](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.16/Leica-M-Darkroom-1.4.16-Posters.zip)
 
-Feature cards / 功能圖 / 機能紹介 — [English](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.12/Leica-M-Darkroom-1.4.12-Features-en.jpg) · [繁體中文](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.12/Leica-M-Darkroom-1.4.12-Features-zh-TW.jpg) · [日本語](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.12/Leica-M-Darkroom-1.4.12-Features-ja.jpg) · [All 18 cards / 全套 ZIP](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.12/Leica-M-Darkroom-1.4.12-Feature-Cards.zip)
+[Release notes](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.4.16) · [Complete feature guide / 完整功能 / 全機能](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.4.16-Features) · [All releases](https://github.com/marvinsir/leica-m-darkroom/releases)
+
+| English | 繁體中文 | 日本語 |
+| --- | --- | --- |
+| [![English poster](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.16/Leica-M-Darkroom-1.4.16-Poster-en.jpg)](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.16/Leica-M-Darkroom-1.4.16-Poster-en.jpg) | [![繁體中文海報](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.16/Leica-M-Darkroom-1.4.16-Poster-zh-TW.jpg)](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.16/Leica-M-Darkroom-1.4.16-Poster-zh-TW.jpg) | [![日本語ポスター](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.16/Leica-M-Darkroom-1.4.16-Poster-ja.jpg)](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.16/Leica-M-Darkroom-1.4.16-Poster-ja.jpg) |
+
+[v1.4.12 feature cards archive](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.4.12)
 
 **White Balance / 白平衡 / ホワイトバランス** · [English](#white-balance-and-editor-layout) · [繁體中文](#白平衡與編修介面) · [日本語](#ホワイトバランスと編集画面)
 
