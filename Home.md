@@ -10,7 +10,9 @@ An offline photo editor and RAW developer for Android, inspired by the colors of
 
 [v1.5.0 features / 功能指南 / 機能ガイド](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.5.0-Features) · [Color LUT design / 色表設計 / LUTの設計](https://github.com/marvinsir/leica-m-darkroom/wiki/Original-Film-LUT-Design) · [Posters / 三語海報 / 3言語ポスター](https://github.com/marvinsir/leica-m-darkroom/tree/main/docs/v1.5.0)
 
-## Public release / 公開版本 / 一般公開版 · v1.4.20
+[Download the preview APK / 下載預覽版 / プレビュー版APK](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.5.0/M-Private-Darkroom-1.5.0-arm64.apk) · Android 10+ · ARM64
+
+## Stable release / 穩定版 / 安定版 · v1.4.20
 
 [Android APK](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.20/Leica-M-Darkroom-1.4.20-arm64.apk) · [Source ZIP](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.20/Leica-M-Darkroom-1.4.20-source.zip) · [Posters ZIP / 三語海報 / 3言語ポスター](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.20/Leica-M-Darkroom-1.4.20-Posters.zip)
 
@@ -24,7 +26,7 @@ An offline photo editor and RAW developer for Android, inspired by the colors of
 
 | Version | Wiki guide | GitHub release |
 | --- | --- | --- |
-| v1.5.0 | [Development preview](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.5.0-Features) | Public documentation |
+| v1.5.0 | [Development preview](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.5.0-Features) | [v1.5.0 preview](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.5.0) |
 | v1.4.20 | [Guide, changes, and posters](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.4.20-Features) | [v1.4.20](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.4.20) |
 | v1.4.16 | [Guide and posters](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.4.16-Features) | [v1.4.16](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.4.16) |
 | v1.4.12 | Feature cards in Release | [v1.4.12](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.4.12) |
