@@ -4,6 +4,16 @@ An offline photo editor and RAW developer for Android, inspired by the colors of
 
 [English](#english) · [繁體中文](#繁體中文) · [日本語](#日本語)
 
+## M Private Darkroom v1.5.3 · Latest release · 最新版
+
+[Download APK · 下載 APK · APKをダウンロード](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.5.3) · [Complete first-use guide · 完整功能指南 · はじめてのガイド](v1.5.3-Guide) · [Three-language posters · 三語海報 · 3言語ポスター](https://github.com/marvinsir/leica-m-darkroom/tree/main/docs/v1.5.3)
+
+Color and monochrome paper controls have been fixed. Settings now includes Clear History.
+
+彩色紙基暖度和黑白相紙色調已修正，設定新增清空歷史紀錄。
+
+カラーとモノクロの紙の色調を修正し、設定に編集履歴の消去を追加しました。
+
 ## v1.5.0 Official Release / 正式版 / 正式リリース
 
 40 original LUTs, 13 texture controls, and 12 recipes · 40 款原創色表、13 項質感調整、12 款配方 · 40種類のLUT、13項目の質感調整、12種類のレシピ。
@@ -26,6 +36,7 @@ An offline photo editor and RAW developer for Android, inspired by the colors of
 
 | Version | Wiki guide | GitHub release |
 | --- | --- | --- |
+| v1.5.3 | [Complete first-use guide](v1.5.3-Guide) | [v1.5.3 release](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.5.3) |
 | v1.5.0 | [Feature guide](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.5.0-Features) | [v1.5.0 release](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.5.0) |
 | v1.4.20 | [Guide, changes, and posters](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.4.20-Features) | [v1.4.20](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.4.20) |
 | v1.4.16 | [Guide and posters](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.4.16-Features) | [v1.4.16](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.4.16) |
