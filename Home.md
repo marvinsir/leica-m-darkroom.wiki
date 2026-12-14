@@ -3,7 +3,7 @@
 ## v1.6.1 · Latest release · 最新正式版 · 最新版
 
 **Android 10+ · ARM64**　 [Android APK](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.6.1/M-Private-Darkroom-1.6.1-arm64.apk) · [Source ZIP](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.6.1/M-Private-Darkroom-1.6.1-source.zip) · [GitHub Release](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.6.1)  
-**[English](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.6.1%E2%80%90Guide#english) · [繁體中文](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.6.1%E2%80%90Guide#繁體中文) · [日本語](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.6.1%E2%80%90Guide#日本語)**　 [Release notes · 更新說明 · 更新内容](https://github.com/marvinsir/leica-m-darkroom/blob/main/docs/v1.6.1/Release-Notes.md)
+**[English](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.6.1-Guide#english) · [繁體中文](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.6.1-Guide#繁體中文) · [日本語](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.6.1-Guide#日本語)**　 [Release notes · 更新說明 · 更新内容](https://github.com/marvinsir/leica-m-darkroom/blob/main/docs/v1.6.1/Release-Notes.md)
 
 | English | 繁體中文 | 日本語 |
 | --- | --- | --- |
@@ -13,7 +13,7 @@
 
 Import a JPEG or supported RAW and try **Develop → FAST** for an M9-inspired look. Hold the picture to compare, then choose **Save Copy**. Try 40 original LUTs, import a .cube or open Film to invert a negative. Everything runs on your device, free and ad-free.
 
-Turn the phone sideways to see the photograph and controls side by side. Use **Settings → Workspace layout** for tabletop mode. Tap the histogram to switch between luminance and RGB. [Read the full guide](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.6.1%E2%80%90Guide#english).
+Turn the phone sideways to see the photograph and controls side by side. Use **Settings → Workspace layout** for tabletop mode. Tap the histogram to switch between luminance and RGB. [Read the full guide](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.6.1-Guide#english).
 
 **Keep the old app installed.** A new ID and signing key make this a separate installation. Existing projects and custom LUTs stay in the old app. Tap M to verify version 1.6.1, build 40.
 
@@ -21,7 +21,7 @@ Turn the phone sideways to see the photograph and controls side by side. Use **S
 
 匯入 JPEG 或支援的 RAW，選「顯影 → 快速」試試 M9 色彩。長按照片對照原圖，滿意後點「儲存副本」。也能比較 40 款原創 LUT、載入自己的 .cube，或在「底片」把翻拍的負片轉成正像。免費、無廣告，全程離線。
 
-手機轉橫後，左邊看照片、右邊調細節。摺疊螢幕可以到「設定 → 工作區配置」選擇桌面模式。輕點直方圖，切換亮度與 RGB。[閱讀完整指南](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.6.1%E2%80%90Guide#繁體中文)。
+手機轉橫後，左邊看照片、右邊調細節。摺疊螢幕可以到「設定 → 工作區配置」選擇桌面模式。輕點直方圖，切換亮度與 RGB。[閱讀完整指南](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.6.1-Guide#繁體中文)。
 
 **請先保留舊版。** 套件名稱和簽章已更換，舊版歷史專案及自訂 LUT 仍留在舊版。點 M 圖示確認版本為 1.6.1、組建 40。
 
@@ -29,7 +29,7 @@ Turn the phone sideways to see the photograph and controls side by side. Use **S
 
 JPEGや対応するRAWを読み込み、「現像 → 高速」でM9の色合いを試してみてください。長押しで元の写真と見比べ、「コピーを保存」で仕上がりを残せます。40種類のオリジナルLUTや手持ちの.cubeで色を作ったり、複写したネガを反転したりできます。無料・広告なし、すべて端末内で処理します。
 
-横画面では左に写真、右にツールが並びます。「設定 → 画面レイアウト」からテーブルトップを選べます。ヒストグラムはタップで輝度とRGBを切り替えられます。[詳しい使い方](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.6.1%E2%80%90Guide#日本語)。
+横画面では左に写真、右にツールが並びます。「設定 → 画面レイアウト」からテーブルトップを選べます。ヒストグラムはタップで輝度とRGBを切り替えられます。[詳しい使い方](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.6.1-Guide#日本語)。
 
 **旧版は残しておいてください。** アプリIDと署名鍵が変わり、編集履歴と読み込んだLUTは旧版に残ります。Mアイコンで1.6.1・ビルド40をご確認ください。
 
@@ -39,7 +39,7 @@ JPEGや対応するRAWを読み込み、「現像 → 高速」でM9の色合い
 
 | Version | Wiki guide | GitHub release |
 | --- | --- | --- |
-| **v1.6.1** | [First-use guide · 新手指南 · 使い方](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.6.1%E2%80%90Guide) | [v1.6.1](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.6.1) |
+| **v1.6.1** | [First-use guide · 新手指南 · 使い方](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.6.1-Guide) | [v1.6.1](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.6.1) |
 | v1.6.0 | [Five workspaces](https://github.com/marvinsir/leica-m-darkroom/tree/main/docs/v1.6.0) | [v1.6.0](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.6.0) |
 | v1.5.3 | [Complete first-use guide](v1.5.3-Guide) | [v1.5.3 release](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.5.3) |
 | v1.5.0 | [Feature guide](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.5.0-Features) | [v1.5.0 release](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.5.0) |
