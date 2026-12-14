@@ -1,10 +1,63 @@
-# Leica M Darkroom
+# M Private Darkroom · M 私人暗房 · M プライベート暗室
 
-An offline photo editor and RAW developer for Android, inspired by the colors of the Leica M9. · 以 Leica M9 色彩為靈感的 Android 離線暗房。 · Leica M9の色合いをヒントにした、Android用のオフライン暗室アプリ。
+## v1.6.1 · Latest release · 最新正式版 · 最新版
 
-[English](#english) · [繁體中文](#繁體中文) · [日本語](#日本語)
+**Android 10+ · ARM64**　 [Android APK](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.6.1/M-Private-Darkroom-1.6.1-arm64.apk) · [Source ZIP](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.6.1/M-Private-Darkroom-1.6.1-source.zip) · [GitHub Release](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.6.1)  
+**[English](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.6.1%E2%80%90Guide#english) · [繁體中文](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.6.1%E2%80%90Guide#繁體中文) · [日本語](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.6.1%E2%80%90Guide#日本語)**　 [Release notes · 更新說明 · 更新内容](https://github.com/marvinsir/leica-m-darkroom/blob/main/docs/v1.6.1/Release-Notes.md)
 
-## M Private Darkroom v1.5.3 · Latest release · 最新版
+| English | 繁體中文 | 日本語 |
+| --- | --- | --- |
+| [<img src="https://raw.githubusercontent.com/marvinsir/leica-m-darkroom/main/docs/v1.6.1/Poster-en.jpg" width="260" alt="English poster">](https://github.com/marvinsir/leica-m-darkroom/blob/main/docs/v1.6.1/Poster-en.jpg) | [<img src="https://raw.githubusercontent.com/marvinsir/leica-m-darkroom/main/docs/v1.6.1/Poster-zh-TW.jpg" width="260" alt="繁體中文海報">](https://github.com/marvinsir/leica-m-darkroom/blob/main/docs/v1.6.1/Poster-zh-TW.jpg) | [<img src="https://raw.githubusercontent.com/marvinsir/leica-m-darkroom/main/docs/v1.6.1/Poster-ja.jpg" width="260" alt="日本語ポスター">](https://github.com/marvinsir/leica-m-darkroom/blob/main/docs/v1.6.1/Poster-ja.jpg) |
+
+### Your first edit
+
+Import a JPEG or supported RAW and try **Develop → FAST** for an M9-inspired look. Hold the picture to compare, then choose **Save Copy**. Try 40 original LUTs, import a .cube or open Film to invert a negative. Everything runs on your device, free and ad-free.
+
+Turn the phone sideways to see the photograph and controls side by side. Use **Settings → Workspace layout** for tabletop mode. Tap the histogram to switch between luminance and RGB. [Read the full guide](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.6.1%E2%80%90Guide#english).
+
+**Keep the old app installed.** A new ID and signing key make this a separate installation. Existing projects and custom LUTs stay in the old app. Tap M to verify version 1.6.1, build 40.
+
+### 第一次修圖
+
+匯入 JPEG 或支援的 RAW，選「顯影 → 快速」試試 M9 色彩。長按照片對照原圖，滿意後點「儲存副本」。也能比較 40 款原創 LUT、載入自己的 .cube，或在「底片」把翻拍的負片轉成正像。免費、無廣告，全程離線。
+
+手機轉橫後，左邊看照片、右邊調細節。摺疊螢幕可以到「設定 → 工作區配置」選擇桌面模式。輕點直方圖，切換亮度與 RGB。[閱讀完整指南](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.6.1%E2%80%90Guide#繁體中文)。
+
+**請先保留舊版。** 套件名稱和簽章已更換，舊版歷史專案及自訂 LUT 仍留在舊版。點 M 圖示確認版本為 1.6.1、組建 40。
+
+### 最初の一枚を仕上げる
+
+JPEGや対応するRAWを読み込み、「現像 → 高速」でM9の色合いを試してみてください。長押しで元の写真と見比べ、「コピーを保存」で仕上がりを残せます。40種類のオリジナルLUTや手持ちの.cubeで色を作ったり、複写したネガを反転したりできます。無料・広告なし、すべて端末内で処理します。
+
+横画面では左に写真、右にツールが並びます。「設定 → 画面レイアウト」からテーブルトップを選べます。ヒストグラムはタップで輝度とRGBを切り替えられます。[詳しい使い方](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.6.1%E2%80%90Guide#日本語)。
+
+**旧版は残しておいてください。** アプリIDと署名鍵が変わり、編集履歴と読み込んだLUTは旧版に残ります。Mアイコンで1.6.1・ビルド40をご確認ください。
+
+[Original Film LUT design · 色表設計 · LUTの設計](https://github.com/marvinsir/leica-m-darkroom/wiki/Original-Film-LUT-Design) · [Issues](https://github.com/marvinsir/leica-m-darkroom/issues)
+
+## Version index / 版本索引 / バージョン一覧
+
+| Version | Wiki guide | GitHub release |
+| --- | --- | --- |
+| **v1.6.1** | [First-use guide · 新手指南 · 使い方](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.6.1%E2%80%90Guide) | [v1.6.1](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.6.1) |
+| v1.6.0 | [Five workspaces](https://github.com/marvinsir/leica-m-darkroom/tree/main/docs/v1.6.0) | [v1.6.0](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.6.0) |
+| v1.5.3 | [Complete first-use guide](v1.5.3-Guide) | [v1.5.3 release](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.5.3) |
+| v1.5.0 | [Feature guide](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.5.0-Features) | [v1.5.0 release](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.5.0) |
+| v1.4.20 | [Guide, changes, and posters](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.4.20-Features) | [v1.4.20](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.4.20) |
+| v1.4.16 | [Guide and posters](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.4.16-Features) | [v1.4.16](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.4.16) |
+| v1.4.12 | Feature cards in Release | [v1.4.12](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.4.12) |
+
+[All releases](https://github.com/marvinsir/leica-m-darkroom/releases)
+
+**White Balance / 白平衡 / ホワイトバランス** · [English](#white-balance-and-editor-layout) · [繁體中文](#白平衡與編修介面) · [日本語](#ホワイトバランスと編集画面)
+
+
+## Archive · 歷史文件 · 旧版の資料
+
+<details>
+<summary>1.5.3 and earlier · 1.5.3 及更早版本 · 1.5.3以前のガイド</summary>
+
+## M Private Darkroom v1.5.3 · Previous release · 舊版 · 旧版
 
 [Download APK · 下載 APK · APKをダウンロード](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.5.3) · [Complete first-use guide · 完整功能指南 · はじめてのガイド](v1.5.3-Guide) · [Three-language posters · 三語海報 · 3言語ポスター](https://github.com/marvinsir/leica-m-darkroom/tree/main/docs/v1.5.3)
 
@@ -31,20 +84,6 @@ Color and monochrome paper controls have been fixed. Settings now includes Clear
 | English | 繁體中文 | 日本語 |
 | --- | --- | --- |
 | [<img src="https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.20/Leica-M-Darkroom-1.4.20-Poster-en.jpg" alt="English poster" width="260">](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.20/Leica-M-Darkroom-1.4.20-Poster-en.jpg) | [<img src="https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.20/Leica-M-Darkroom-1.4.20-Poster-zh-TW.jpg" alt="繁體中文海報" width="260">](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.20/Leica-M-Darkroom-1.4.20-Poster-zh-TW.jpg) | [<img src="https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.20/Leica-M-Darkroom-1.4.20-Poster-ja.jpg" alt="日本語ポスター" width="260">](https://github.com/marvinsir/leica-m-darkroom/releases/download/v1.4.20/Leica-M-Darkroom-1.4.20-Poster-ja.jpg) |
-
-## Version index / 版本索引 / バージョン一覧
-
-| Version | Wiki guide | GitHub release |
-| --- | --- | --- |
-| v1.5.3 | [Complete first-use guide](v1.5.3-Guide) | [v1.5.3 release](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.5.3) |
-| v1.5.0 | [Feature guide](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.5.0-Features) | [v1.5.0 release](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.5.0) |
-| v1.4.20 | [Guide, changes, and posters](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.4.20-Features) | [v1.4.20](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.4.20) |
-| v1.4.16 | [Guide and posters](https://github.com/marvinsir/leica-m-darkroom/wiki/v1.4.16-Features) | [v1.4.16](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.4.16) |
-| v1.4.12 | Feature cards in Release | [v1.4.12](https://github.com/marvinsir/leica-m-darkroom/releases/tag/v1.4.12) |
-
-[All releases](https://github.com/marvinsir/leica-m-darkroom/releases)
-
-**White Balance / 白平衡 / ホワイトバランス** · [English](#white-balance-and-editor-layout) · [繁體中文](#白平衡與編修介面) · [日本語](#ホワイトバランスと編集画面)
 
 ## English
 
@@ -201,3 +240,6 @@ The film-stock density coefficients and RGB matrices are adapted from [DarkSlide
 - **DAEDAL Film & Mono** · The original eight presets and their CC0 1.0 notice are included with the app. [Project page](https://daedal.art/resources/film-and-mono-pack/) · [Original ZIP](https://github.com/luciansofronie/daedal-downloads/releases/download/packs-v1/DAEDAL_Film_and_Mono_Pack.zip) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 - **More LUTs to try** · [xMosaique 18-LUT ZIP](https://xmosaique.com/assets/luts/xmosaique-luts.zip) · [slay Cinematic LUTs](https://github.com/slaycamera/luts/tree/main/luts)
 - **Feedback · 回報問題 · 不具合報告** · [GitHub Issues](https://github.com/marvinsir/leica-m-darkroom/issues)
+
+
+</details>
